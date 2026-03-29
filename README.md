@@ -41,15 +41,12 @@ python ResNet101_baseline.py
 ```
 
 Outputs saved to `outputs/`:
-
-| File | Description |
-|---|---|
-| `best_model.pth` | Best checkpoint (highest val acc) |
-| `training_log.csv` | Per-epoch lr, loss, accuracy |
-| `training_curve.png` | Loss / Accuracy / LR curves |
-| `confusion_matrix.png` | Validation confusion matrix |
-| `val_prediction.csv` | Validation predictions with ground truth |
-| `prediction.csv` | Test set predictions |
+- `best_model.pth` — best checkpoint
+- `training_log.csv` — per-epoch lr, loss, accuracy
+- `training_curve.png` — loss / accuracy / LR curves
+- `confusion_matrix.png` — validation confusion matrix
+- `val_prediction.csv` — validation predictions
+- `prediction.csv` — test set predictions
 
 ### Additional Experiment (Focal Loss)
 
@@ -58,19 +55,15 @@ python additional.py
 ```
 
 Outputs saved to `output_additional/`:
-
-| File | Description |
-|---|---|
-| `best_model_focal.pth` | Best Focal Loss checkpoint |
-| `training_log_focal.csv` | Focal Loss training log |
-| `training_curve_focal.png` | Focal Loss training curves |
-| `confusion_matrix_focal.png` | Focal Loss confusion matrix |
-| `val_prediction_focal.csv` | Focal Loss val predictions |
-| `prediction_focal.csv` | Focal Loss test predictions |
-| `experiment_comparison.png` | CE vs Focal val acc comparison |
+- `best_model_focal.pth` — best Focal Loss checkpoint
+- `training_log_focal.csv` — Focal Loss training log
+- `training_curve_focal.png` — Focal Loss training curves
+- `confusion_matrix_focal.png` — Focal Loss confusion matrix
+- `val_prediction_focal.csv` — Focal Loss val predictions
+- `prediction_focal.csv` — Focal Loss test predictions
+- `experiment_comparison.png` — CE vs Focal val acc comparison
 
 > CE baseline log is reused from `outputs/training_log.csv` automatically.
-
 
 ## Performance Snapshot
 
